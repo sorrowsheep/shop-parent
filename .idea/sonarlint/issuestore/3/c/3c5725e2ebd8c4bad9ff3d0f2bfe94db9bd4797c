@@ -1,0 +1,196 @@
+
+a	java:S112 "FDefine and throw a dedicated exception instead of using a generic one.(Ï’üŸûÿÿÿÿ
+\	java:S112ù
+"FDefine and throw a dedicated exception instead of using a generic one.(¿ò‘¬
+c	java:S112à"FDefine and throw a dedicated exception instead of using a generic one.(î„˜Á8×©°Œ2
+o
+java:S2293>"YReplace the type specification in this constructor call with the diamond operator ("<>").(‹ß¥æ
+u
+java:S2293"YReplace the type specification in this constructor call with the diamond operator ("<>").(»”Êøøÿÿÿÿ
+p
+java:S2293³"YReplace the type specification in this constructor call with the diamond operator ("<>").(¦ìØï
+u
+java:S2293¤"YReplace the type specification in this constructor call with the diamond operator ("<>").(„¢Áòÿÿÿÿÿ
+u
+java:S2293º"YReplace the type specification in this constructor call with the diamond operator ("<>").(î÷éøÿÿÿÿ
+p
+java:S2293Ì"YReplace the type specification in this constructor call with the diamond operator ("<>").(Ë”±æ
+p
+java:S2293ß"YReplace the type specification in this constructor call with the diamond operator ("<>").(åšÉô
+u
+java:S2293•"YReplace the type specification in this constructor call with the diamond operator ("<>").(ÇÛ‘ùÿÿÿÿ
+p
+java:S2293¹"YReplace the type specification in this constructor call with the diamond operator ("<>").(åšÉô
+u
+java:S2293”"YReplace the type specification in this constructor call with the diamond operator ("<>").(şƒ…¸şÿÿÿÿ
+p
+java:S2293È"YReplace the type specification in this constructor call with the diamond operator ("<>").(Ä‘á²
+p
+java:S2293é"YReplace the type specification in this constructor call with the diamond operator ("<>").(Ä‘á²
+o
+java:S2293½"YReplace the type specification in this constructor call with the diamond operator ("<>").(¦’"
+i
+java:S1192æ"MDefine a constant instead of duplicating this literal "header_{}_{}" 3 times.(å½”˜şÿÿÿÿ
+m
+java:S1192Ú"QDefine a constant instead of duplicating this literal "data_{}_{}_{}_{}" 3 times.(™Äƒõıÿÿÿÿ
+b
+java:S1192ä"FDefine a constant instead of duplicating this literal "Arial" 5 times.(´µÜÕùÿÿÿÿ
+b
+java:S1192„"FDefine a constant instead of duplicating this literal "total" 3 times.(Üõ·îÿÿÿÿÿ
+l
+java:S1104>"VMake sysDictMap a static final constant or non-public and provide accessors if needed.(‹ß¥æ
+g
+java:S1104˜"QMake clazz a static final constant or non-public and provide accessors if needed.(”¹„=
+p
+java:S1104"YMake excludeFields a static final constant or non-public and provide accessors if needed.(ş€ƒß
+W
+java:S1226"@Introduce a new variable instead of reusing the parameter "row".(¿©•Œ
+W
+java:S1226¼"@Introduce a new variable instead of reusing the parameter "row".(¿©•Œ
+k
+java:S3824“
+"HReplace this "Map.containsKey()" with a call to "Map.computeIfAbsent()".(¤òßüÿÿÿÿ8øÿŒ°Œ2
+k
+java:S3824š"HReplace this "Map.containsKey()" with a call to "Map.computeIfAbsent()".(¤“¨£øÿÿÿÿ8ùÿŒ°Œ2
+n	java:S115C"ZRename this constant name to match the regular expression '^[A-Z][A-Z0-9]*(_[A-Z0-9]+)*$'.(®ëö+
+8
+java:S23869"Make this member "protected".(ÅŞÅšûÿÿÿÿ
+‚
+java:S1149Ë"_Replace the synchronized class "StringBuffer" by an unsynchronized one such as "StringBuilder".(£éè­üÿÿÿÿ8Œ€°Œ2
+O
+java:S1117û"8Rename "list" which hides the field declared at line 97.(Ğ²Úº
+t
+java:S2139€"XEither log this exception and handle it, or rethrow it with some contextual information.(¼Ôîàùÿÿÿÿ
+a
+java:S3252•"JUse static access with "org.apache.commons.lang3.StringUtils" for "EMPTY".(Ï™ß
+u
+java:S3776 "RRefactor this method to reduce its Cognitive Complexity from 90 to the 15 allowed.(Ï’üŸûÿÿÿÿ8¿€°Œ2
+[
+java:S1117¤"8Rename "list" which hides the field declared at line 97.(„¢Áòÿÿÿÿÿ8Ã€°Œ2
+W
+java:S1117¦"9Rename "sheet" which hides the field declared at line 87.(Ä˜ÛŒ8Å€°Œ2
+W
+java:S1117Ë";Rename "fields" which hides the field declared at line 102.(Ùùß€üÿÿÿÿ
+J
+java:S1874å"3Remove this use of "newInstance"; it is deprecated.(§÷—ç
+p
+java:S3252î"MUse static access with "org.apache.commons.lang3.StringUtils" for "endsWith".(ó´Ùîùÿÿÿÿ8Ö€°Œ2
+r
+java:S3252ğ"TUse static access with "org.apache.commons.lang3.StringUtils" for "substringBefore".(Ùëö8×€°Œ2
+q
+java:S3252ÿ"NUse static access with "org.apache.commons.lang3.StringUtils" for "isNumeric".(Û ûÿÿÿÿ8Û€°Œ2
+l
+java:S3252ƒ"NUse static access with "org.apache.commons.lang3.StringUtils" for "isNumeric".(‡ÜŠŠ8ß€°Œ2
+h
+java:S3252Ô"JUse static access with "org.apache.commons.lang3.StringUtils" for "EMPTY".(‹è¤‰8ê€°Œ2
+h
+java:S3252ï"JUse static access with "org.apache.commons.lang3.StringUtils" for "EMPTY".(€²èì8î€°Œ2
+m
+java:S3252‹"JUse static access with "org.apache.commons.lang3.StringUtils" for "EMPTY".(Â‹ùåûÿÿÿÿ8ñ€°Œ2
+m
+java:S3252£"JUse static access with "org.apache.commons.lang3.StringUtils" for "EMPTY".(½ÎØ€úÿÿÿÿ8õ€°Œ2
+M
+java:S2093Ó"*Change this "try" to a try-with-resources.(ç£êúÿÿÿÿ8ƒ°Œ2
+o
+java:S3776–"RRefactor this method to reduce its Cognitive Complexity from 39 to the 15 allowed.(äå¯58°Œ2
+`
+java:S3358"DExtract this nested ternary operation into an independent statement.(ãŸ™ÿÿÿÿÿ
+E
+java:S1905 ")Remove this unnecessary cast to "Object".(Æõá‡ÿÿÿÿÿ
+U
+java:S1117¾">Rename "subFields" which hides the field declared at line 137.(÷†Ø¯
+C
+java:S3011Ä",This accessibility update should be removed.(–£˜ì
+Q
+java:S1117ß":Rename "styles" which hides the field declared at line 92.(åšÉô
+?
+java:S1172·")Remove this unused method parameter "wb".(”´ø
+Q
+java:S1117¹":Rename "styles" which hides the field declared at line 92.(åšÉô
+Z
+java:S1117Â">Rename "subFields" which hides the field declared at line 137.(š€½…şÿÿÿÿ
+i
+java:S3776–"RRefactor this method to reduce its Cognitive Complexity from 18 to the 15 allowed.(çƒÑ¤
+n
+java:S3252œ"RUse static access with "org.apache.commons.lang3.StringUtils" for "startsWithAny".(¼ÔŒùÿÿÿÿ
+K
+java:S60357"0Replace this alternation with a character class.(ğ€İ›üÿÿÿÿ
+b
+java:S3252 "KUse static access with "org.apache.commons.lang3.StringUtils" for "equals".(·ÔúÜ
+m
+java:S3252¢"JUse static access with "org.apache.commons.lang3.StringUtils" for "EMPTY".(Ãòåõıÿÿÿÿ8Õ°Œ2
+L
+java:S2154ª"0Add an explicit cast to match types of operands.(¡òô¨øÿÿÿÿ
+i
+java:S3252ª"MUse static access with "org.apache.commons.lang3.StringUtils" for "contains".(¡òô¨øÿÿÿÿ
+B
+java:S1452½"&Remove usage of generic wildcard type.(‚¨½²øÿÿÿÿ
+O
+java:S1117Ë"8Rename "type" which hides the field declared at line 77.(¯°›¦
+F
+java:S1172Ú"*Remove this unused method parameter "row".(‹Ğ—ıÿÿÿÿ
+`
+java:S3252ç"IUse static access with "org.apache.commons.lang3.StringUtils" for "join".(“Ë‘Ä
+n
+java:S3776÷"RRefactor this method to reduce its Cognitive Complexity from 19 to the 15 allowed.(Ù¯èùÿÿÿÿ
+F
+java:S1874£"0Remove this use of "setScale"; it is deprecated.(ÍŠ¯5
+,
+java:S3457³"Not enough arguments.(­³ÙŠ
+l
+java:S3252 	"PUse static access with "org.apache.commons.lang3.StringUtils" for "containsAny".(íı¦×úÿÿÿÿ
+d
+java:S3252³	"MUse static access with "org.apache.commons.lang3.StringUtils" for "stripEnd".(´´
+l
+java:S3252Å	"PUse static access with "org.apache.commons.lang3.StringUtils" for "containsAny".(íı¦×úÿÿÿÿ
+d
+java:S3252Ø	"MUse static access with "org.apache.commons.lang3.StringUtils" for "stripEnd".(´´
+Q
+java:S1874€
+"3Remove this use of "newInstance"; it is deprecated.(İ…‚ğ8¤‚°Œ2
+O
+java:S3878
+"8Remove this array creation and simply pass the elements.(Ä¿îÕ
+W
+java:S3457†
+"AFormat specifiers should be used instead of string concatenation.(éüÇ
+D	java:S108œ
+")Either remove or fill this block of code.(ÒÌâ–øÿÿÿÿ
+Q
+java:S1117ı
+":Rename "clazz" which hides the field declared at line 152.(şÑÜ
+C
+java:S3011ÿ
+",This accessibility update should be removed.(˜ÂÓ˜
+i
+java:S3776’"RRefactor this method to reduce its Cognitive Complexity from 30 to the 15 allowed.(…ÉŒ
+^
+java:S1117”";Rename "fields" which hides the field declared at line 102.(şƒ…¸şÿÿÿÿ8Ê‚°Œ2
+C
+java:S3011¢",This accessibility update should be removed.(˜ÂÓ˜
+C
+java:S3011¸",This accessibility update should be removed.(˜ÂÓ˜
+U
+java:S1117Ç">Rename "maxHeight" which hides the field declared at line 117.(ª¥û‹
+n
+java:S3776ó"RRefactor this method to reduce its Cognitive Complexity from 18 to the 15 allowed.(ŠÿÅÈÿÿÿÿÿ
+K
+java:S1172ç"/Remove this unused method parameter "workbook".(Î€Üışÿÿÿÿ
+Z
+java:S1155¦">Use isEmpty() to check whether the collection is empty or not.(¸òÅïúÿÿÿÿ
+Z
+java:S1155®">Use isEmpty() to check whether the collection is empty or not.(øãßÁûÿÿÿÿ
+Z
+java:S1155®">Use isEmpty() to check whether the collection is empty or not.(øãßÁûÿÿÿÿ
+=
+java:S1452´"&Remove usage of generic wildcard type.(©šº¨
+_
+java:S3878¹"CDisambiguate this call by either casting as "Object" or "Object[]".(ÃªÚÇıÿÿÿÿ
+7
+java:S3878Ñ"Remove this array creation.(­æ„¢ùÿÿÿÿ
+Š
+java:S1130à"lRemove the declaration of thrown exception 'java.lang.Exception', as it cannot be thrown from method's body.(î„˜Á8ÆÂ°Œ2
+j
+java:S3252â"GUse static access with "com.alibaba.excel.EasyExcelFactory" for "read".(‘½êõúÿÿÿÿ8ÉÂ°Œ2
+f
+java:S3252ğ"HUse static access with "com.alibaba.excel.EasyExcelFactory" for "write".(†Öíü8ÊÂ°Œ2

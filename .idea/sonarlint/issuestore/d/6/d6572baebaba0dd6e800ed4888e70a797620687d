@@ -1,0 +1,11 @@
+
+g
+java:S1104"QMake chars a static final constant or non-public and provide accessors if needed.(¥Œî•
+A
+java:S1444"+Make this "public static chars" field final(¥Œî•
+3
+java:S2386"Make this member "protected".(¥Œî•
+u
+java:S1149"_Replace the synchronized class "StringBuffer" by an unsynchronized one such as "StringBuilder".(ûæ
+P
+java:S1118":Add a private constructor to hide the implicit public one.(îŸ‡±

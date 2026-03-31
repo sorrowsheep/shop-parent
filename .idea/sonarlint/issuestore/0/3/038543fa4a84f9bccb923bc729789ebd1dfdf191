@@ -1,0 +1,29 @@
+
+E
+java:S3740"/Provide the parametrized type for this generic.(‚Ê«
+D
+java:S5411Ü"(Use a primitive boolean expression here.(ƒˆòíÿÿÿÿÿ
+X
+java:S4973ø"<Strings and Boxed types should be compared using "equals()".(Ä»Úÿÿÿÿÿÿ
+X
+java:S4973ø"<Strings and Boxed types should be compared using "equals()".(Ä»Úÿÿÿÿÿÿ
+S
+java:S4973ü"<Strings and Boxed types should be compared using "equals()".(£ÄıÓ
+S
+java:S4973ü"<Strings and Boxed types should be compared using "equals()".(£ÄıÓ
+S
+java:S4973€"<Strings and Boxed types should be compared using "equals()".(Å¶ğ
+S
+java:S4973€"<Strings and Boxed types should be compared using "equals()".(Å¶ğ
+X
+java:S4973„"<Strings and Boxed types should be compared using "equals()".(†ÃñÇùÿÿÿÿ
+X
+java:S4973„"<Strings and Boxed types should be compared using "equals()".(†ÃñÇùÿÿÿÿ
+d
+java:S2259ã"HA "NullPointerException" could be thrown; "increment()" can return null.(òôùÿÿÿÿÿ
+_
+java:S5361Ø"HReplace this call to "replaceAll()" by a call to the "replace()" method.(«€Û“
+g
+java:S3252ã"KUse static access with "cn.hutool.core.text.CharSequenceUtil" for "padPre".(òôùÿÿÿÿÿ
+U
+java:S1155ğ">Use isEmpty() to check whether the collection is empty or not.(Ûº‘î

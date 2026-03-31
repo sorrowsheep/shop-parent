@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ee041034-5a2b-4623-b97e-c3bcca4766d3" name="Default Changelist" comment="Default Changelist" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CompilerWorkspaceConfiguration">
+    <option name="MAKE_PROJECT_ON_SAVE" value="true" />
+    <option name="PARALLEL_COMPILATION" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="ROOT_SYNC" value="DONT_SYNC" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;sorrowsheep&quot;
+  }
+}</component>
+  <component name="GitSEFilterConfiguration">
+    <file-type-list>
+      <filtered-out-file-type name="LOCAL_BRANCH" />
+      <filtered-out-file-type name="REMOTE_BRANCH" />
+      <filtered-out-file-type name="TAG" />
+      <filtered-out-file-type name="COMMIT_BY_MESSAGE" />
+    </file-type-list>
+  </component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/sorrowsheep/shop-parent.git&quot;,
+    &quot;accountId&quot;: &quot;2e1d9ac8-b250-43ce-a49c-0465cc3af87f&quot;
+  }
+}</component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="customMavenHome" value="D:\newDev\apache-maven-3.9.14" />
+        <option name="localRepository" value="D:\A-dev\maven\myRepo\repository" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
+        <option name="useMavenConfig" value="false" />
+        <option name="userSettingsFile" value="D:\newDev\apache-maven-3.9.14\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+    <option name="importingSettings">
+      <MavenImportingSettings>
+        <option name="jdkForImporter" value="11" />
+      </MavenImportingSettings>
+    </option>
+  </component>
+  <component name="MavenRunner">
+    <option name="jreName" value="11" />
+    <option name="vmOptions" value="-DarchetypeCatalog=internal -Dfile.encoding=GB2312" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="2hOdJYJE5luNMm9ZVFKPWRJIY6r" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="abbreviatePackageNames" value="true" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Spring Boot.DkdApplication.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/shop-parent&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;MavenSettings&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql&quot;
+    ]
+  }
+}</component>
+  <component name="ReactorSettings">
+    <option name="notificationShown" value="true" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\shop-parent" />
+      <recent name="D:\shop-parent\sql" />
+      <recent name="D:\workspace\dkd\dkd-parent\dkd-manage\target\classes\mapper\manage" />
+      <recent name="D:\workspace\dkd\dkd-parent\dkd-manage\src\main\resources\mapper\manage" />
+      <recent name="D:\workspace\dkd\dkd-parent\dkd-manage\src\main" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\shop-parent" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Spring Boot.DkdApplication">
+    <configuration default="true" type="Applet" factoryName="Applet">
+      <option name="WIDTH" value="400" />
+      <option name="HEIGHT" value="300" />
+      <option name="POLICY_FILE" value="$APPLICATION_HOME_DIR$/bin/appletviewer.policy" />
+      <module />
+    </configuration>
+    <configuration default="true" type="#org.jetbrains.idea.devkit.run.PluginConfigurationType">
+      <module name="" />
+      <option name="VM_PARAMETERS" value="-Xmx512m -Xms256m -XX:MaxPermSize=250m -ea" />
+      <option name="PROGRAM_PARAMETERS" />
+      <predefined_log_file enabled="true" id="idea.log" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="VelocityDemoTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.dkd.test.VelocityDemoTest" />
+      <module name="shop-generator" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.dkd.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="Application" factoryName="Application">
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JUnit" factoryName="JUnit">
+      <option name="TEST_OBJECT" value="class" />
+      <option name="WORKING_DIRECTORY" value="%MODULE_WORKING_DIR%" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="shop-quartz" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="shop-quartz" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+    <configuration name="DkdApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="shop-admin" />
+      <option name="SHORTEN_COMMAND_LINE" value="NONE" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.dkd.ShopApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="TestNG">
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="WORKING_DIRECTORY" value="%MODULE_WORKING_DIR%" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Spring Boot.DkdApplication" />
+      <item itemvalue="应用程序.VelocityDemoTest" />
+    </list>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.32098.37" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.32098.37" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="SvnConfiguration">
+    <configuration>C:\Users\ys\AppData\Roaming\Subversion</configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ee041034-5a2b-4623-b97e-c3bcca4766d3" name="Default Changelist" comment="" />
+      <created>1717468987747</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1717468987747</updated>
+      <workItem from="1717468990498" duration="4862000" />
+      <workItem from="1717554385936" duration="1483000" />
+      <workItem from="1717571764224" duration="2750000" />
+      <workItem from="1717579013328" duration="9806000" />
+      <workItem from="1717664908243" duration="7386000" />
+      <workItem from="1717941674581" duration="92000" />
+      <workItem from="1718072323381" duration="20545000" />
+      <workItem from="1718327249122" duration="99000" />
+      <workItem from="1718333076864" duration="3114000" />
+      <workItem from="1718416668506" duration="1821000" />
+      <workItem from="1718500497981" duration="607000" />
+      <workItem from="1718589365241" duration="6913000" />
+      <workItem from="1718685836160" duration="1617000" />
+      <workItem from="1718715757899" duration="10353000" />
+      <workItem from="1718932672412" duration="1456000" />
+      <workItem from="1719142506477" duration="636000" />
+      <workItem from="1719147470149" duration="643000" />
+      <workItem from="1720495301478" duration="589000" />
+      <workItem from="1720495943190" duration="608000" />
+      <workItem from="1720505936461" duration="2248000" />
+      <workItem from="1720578479087" duration="9995000" />
+      <workItem from="1720661290210" duration="5024000" />
+      <workItem from="1720746930720" duration="4807000" />
+      <workItem from="1721010977118" duration="5658000" />
+      <workItem from="1721181166941" duration="4607000" />
+      <workItem from="1721203133842" duration="9136000" />
+      <workItem from="1721394024616" duration="9643000" />
+      <workItem from="1721628695439" duration="49000" />
+      <workItem from="1721717085855" duration="1342000" />
+      <workItem from="1721786787005" duration="9088000" />
+      <workItem from="1721871985865" duration="6820000" />
+      <workItem from="1721957021350" duration="20747000" />
+      <workItem from="1722307708997" duration="13790000" />
+      <workItem from="1722829215053" duration="18000" />
+      <workItem from="1722829249386" duration="3608000" />
+      <workItem from="1722846688443" duration="698000" />
+      <workItem from="1722930154501" duration="17175000" />
+      <workItem from="1723081453478" duration="22603000" />
+      <workItem from="1723254733208" duration="4853000" />
+      <workItem from="1723427861665" duration="46083000" />
+      <workItem from="1723687056420" duration="27360000" />
+      <workItem from="1774695046349" duration="159000" />
+      <workItem from="1774695213631" duration="18000" />
+      <workItem from="1774695305403" duration="753000" />
+      <workItem from="1774696351605" duration="1203000" />
+      <workItem from="1774701578113" duration="7401000" />
+      <workItem from="1774844510539" duration="6326000" />
+      <workItem from="1774945269320" duration="1696000" />
+      <workItem from="1774947156268" duration="531000" />
+      <workItem from="1774947709971" duration="110000" />
+      <workItem from="1774947946472" duration="1087000" />
+    </task>
+    <task id="LOCAL-00001" summary="Default Changelist">
+      <option name="closed" value="true" />
+      <created>1774948473457</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1774948473457</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Default Changelist">
+      <option name="closed" value="true" />
+      <created>1774948696889</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1774948696889</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Default Changelist">
+      <option name="closed" value="true" />
+      <created>1774948827612</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1774948827612</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Default Changelist">
+      <option name="closed" value="true" />
+      <created>1774948832853</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1774948832853</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+    <MESSAGE value="Default Changelist" />
+    <option name="LAST_COMMIT_MESSAGE" value="Default Changelist" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/shop-system/src/main/java/com/dkd/system/service/impl/SysMenuServiceImpl.java</url>
+          <line>458</line>
+          <option name="timeStamp" value="30" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/dkd_parent$DkdApplication.ic" NAME="DkdApplication Coverage Results" MODIFIED="1722058517276" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" />
+  </component>
+</project>

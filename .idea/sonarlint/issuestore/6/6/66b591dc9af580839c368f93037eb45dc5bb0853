@@ -1,0 +1,17 @@
+
+\	java:S112­"FDefine and throw a dedicated exception instead of using a generic one.(¢Õ‘ƒ
+t
+java:S22932"YReplace the type specification in this constructor call with the diamond operator ("<>").(‡ú÷íüÿÿÿÿ
+8
+java:S1643Ì"Use a StringBuilder instead.(µÛÜ•ùÿÿÿÿ
+8
+java:S2386/"Make this member "protected".(‡—Á†şÿÿÿÿ
+ƒ
+java:S1130­"lRemove the declaration of thrown exception 'java.lang.Exception', as it cannot be thrown from method's body.(¢Õ‘ƒ
+f
+java:S1858Ì"J"jsonObj" is already a string, there's no need to call "toString()" on it.(µÛÜ•ùÿÿÿÿ
+D	java:S108Ï")Either remove or fill this block of code.(ÒÌâ–øÿÿÿÿ
+L
+java:S1751ò"6Remove this "return" statement or make it conditional.(Õ¸¦"
+M
+java:S1751û"6Remove this "return" statement or make it conditional.(ÚöÄ

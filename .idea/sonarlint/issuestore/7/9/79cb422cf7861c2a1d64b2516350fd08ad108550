@@ -1,0 +1,13 @@
+
+t
+java:S2293I"YReplace the type specification in this constructor call with the diamond operator ("<>").(†þ´×þÿÿÿÿ
+p
+java:S2293¾"YReplace the type specification in this constructor call with the diamond operator ("<>").(éœ¬
+b
+java:S3252ô"KUse static access with "org.apache.commons.lang3.StringUtils" for "equals".(ˆ€ØÈ
+Z
+java:S1155–">Use isEmpty() to check whether the collection is empty or not.(ô§Ùºýÿÿÿÿ
+A
+java:S1905Â"*Remove this unnecessary cast to "SysDept".(²‚ŒÂ
+Z
+java:S1155Ð">Use isEmpty() to check whether the collection is empty or not.(Ó¦Ý³ýÿÿÿÿ

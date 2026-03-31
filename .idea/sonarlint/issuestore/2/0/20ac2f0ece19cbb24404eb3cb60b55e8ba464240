@@ -1,0 +1,15 @@
+
+p
+java:S2293ã"YReplace the type specification in this constructor call with the diamond operator ("<>").(Ì¿õ
+u
+java:S2293ñ"YReplace the type specification in this constructor call with the diamond operator ("<>").(çâîÀıÿÿÿÿ
+-
+java:S2176"Rename this class.(êšşÿÿÿÿ
+i
+java:S3252×"RUse static access with "org.apache.commons.lang3.StringUtils" for "startsWithAny".(Åàä
+c
+java:S3252ø"LUse static access with "org.apache.commons.lang3.StringUtils" for "isBlank".(¤ƒíÁ
+c
+java:S3252ÿ"LUse static access with "org.apache.commons.lang3.StringUtils" for "isBlank".(Î£×Ğ
+i
+java:S1871æ"MThis branch's code block is the same as the block for the branch on line 482.(ÒÌâ–øÿÿÿÿ

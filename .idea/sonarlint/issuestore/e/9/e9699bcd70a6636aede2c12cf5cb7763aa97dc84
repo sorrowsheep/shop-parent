@@ -1,0 +1,37 @@
+
+v
+java:S2293­"YReplace the type specification in this constructor call with the diamond operator ("<>").(ƒù¿w8¦ìœı”2
+|
+java:S2293Ì"YReplace the type specification in this constructor call with the diamond operator ("<>").(¡ùöÑıÿÿÿÿ8§ìœı”2
+|
+java:S2293Ü"YReplace the type specification in this constructor call with the diamond operator ("<>").(¡ùöÑıÿÿÿÿ8¨ìœı”2
+u
+java:S2293÷"YReplace the type specification in this constructor call with the diamond operator ("<>").(¯¬­ÿÿÿÿÿ
+u
+java:S2293ä"YReplace the type specification in this constructor call with the diamond operator ("<>").(¯¬­ÿÿÿÿÿ
+w
+java:S2293“"YReplace the type specification in this constructor call with the diamond operator ("<>").(Ò åÛ8Æ‹ı”2
+i
+java:S3252¾"KUse static access with "org.apache.commons.lang3.StringUtils" for "equals".(åñ¾Ù8ïğœı”2
+k
+java:S3252Ñ"OUse static access with "org.apache.commons.lang3.StringUtils" for "capitalize".(›¾ò¦ûÿÿÿÿ
+i
+java:S3252Ò"KUse static access with "org.apache.commons.lang3.StringUtils" for "equals".(ÿÖƒ¦8ùğœı”2
+l
+java:S3252â"OUse static access with "org.apache.commons.lang3.StringUtils" for "capitalize".(Ğ«¼-8€ñœı”2
+F
+java:S1905û"*Remove this unnecessary cast to "SysMenu".(š³Áùÿÿÿÿ
+m
+java:S3252û"OUse static access with "org.apache.commons.lang3.StringUtils" for "capitalize".(¬¦¸·8‘ñœı”2
+f
+java:S3252ÿ"JUse static access with "org.apache.commons.lang3.StringUtils" for "EMPTY".(«´Ÿıÿÿÿÿ
+=
+java:S1075–"&Remove this hard-coded path-delimiter.(ÁàŞÈ
+A
+java:S1905é"*Remove this unnecessary cast to "SysMenu".(·€ÄÓ
+H
+java:S1905˜"*Remove this unnecessary cast to "SysMenu".(ßª‘ÿ8ëÇ‹ı”2
+Z
+java:S1155©">Use isEmpty() to check whether the collection is empty or not.(Ó¦İ³ıÿÿÿÿ
+l
+java:S3252³"PUse static access with "org.apache.commons.lang3.StringUtils" for "replaceEach".(öêİ­şÿÿÿÿ
